@@ -1,0 +1,15 @@
+{
+  "name": "Phone Booth of the Day",
+  "short_name": "PBOTD",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#1a73e8",
+  "icons": [
+    {
+      "src": "https://raw.githubusercontent.com/payphonemapper/webimages/refs/heads/main/pbotd_app.PNG",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
